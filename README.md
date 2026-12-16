@@ -2,7 +2,8 @@
 
 **Senior Technical Program Manager · Agentic AI systems · Lending & fintech platforms**
 
-I lead product and platform programs in lending, banking and insurance, and I build agentic AI systems hands-on. I started as a software engineer and now work where program leadership meets AI system design.
+I lead product and platform programs in lending, banking and insurance, and I build agentic AI systems hands-on. 
+I started as a software engineer and now work where program leadership meets AI system design.
 
 ## What I focus on
 
